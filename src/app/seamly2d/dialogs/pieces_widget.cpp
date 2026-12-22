@@ -233,7 +233,7 @@ void PiecesWidget::togglePiece(quint32 id)
         }
     }
 
-    ui->tableWidget->selectRow(selectedRow);
+    ui->tableWidget->setCurrentCell(selectedRow, 0);
     ui->tableWidget->setSortingEnabled(true);
 }
 

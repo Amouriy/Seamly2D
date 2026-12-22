@@ -1636,6 +1636,21 @@ void PatternPieceTool::contextMenuEvent(QGraphicsSceneContextMenuEvent *event)
 //---------------------------------------------------------------------------------------------------------------------
 void PatternPieceTool::keyReleaseEvent(QKeyEvent *event)
 {
+    // Releases of shortcuts such as Ctrl+S arrive here too. If Ctrl was released just before the letter it looked like
+    // a plain S and switched off the seam allowance.
+    if (event->key() == Qt::Key_Control)
+    {
+        m_ctrl_release_timer.start();
+    }
+    const bool with_ctrl = (event->modifiers() & Qt::ControlModifier)
+                           || (m_ctrl_release_timer.isValid() && m_ctrl_release_timer.elapsed() < 500);
+    const bool uses_ctrl = event->key() == Qt::Key_L || event->key() == Qt::Key_Home || event->key() == Qt::Key_End;
+    if (with_ctrl && !uses_ctrl)
+    {
+        QGraphicsPathItem::keyReleaseEvent(event);
+        return;
+    }
+
     VPiece piece = VAbstractTool::data.GetPiece(m_id);
     switch (event->key())
     {

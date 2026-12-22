@@ -82,7 +82,7 @@ QAbstractSpinBox::up-arrow { image: url(:/modern/chevron-up.png); width: 10px; h
 QAbstractSpinBox::down-arrow { image: url(:/modern/chevron-down.png); width: 10px; height: 10px; }
 
 /* Buttons */
-QPushButton { background: #FFFFFF; border: 1px solid #CBD4E1; border-radius: 6px; padding: 5px 12px; color: #26324A; }
+QPushButton { background: #FFFFFF; border: 1px solid #CBD4E1; border-radius: 6px; padding: 4px 12px; color: #26324A; }
 QPushButton:hover { background: #F1F5FC; border-color: #9DBBEC; }
 QPushButton:pressed, QPushButton:checked { background: #E4EDFB; border-color: #9DBBEC; }
 QPushButton:focus { border-color: #2563C9; }

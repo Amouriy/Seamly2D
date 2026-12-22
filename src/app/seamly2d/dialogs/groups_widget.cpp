@@ -572,7 +572,7 @@ void GroupsWidget::updateGroups()
     fillTable(m_doc->getGroups());
     if (ui->groups_table_widget->rowCount() != 0 || row != -1 || row <= ui->groups_table_widget->rowCount())
     {
-        ui->groups_table_widget->selectRow(row);
+        ui->groups_table_widget->setCurrentCell(row, 0);
     }
     fillGroupItemList();
 }

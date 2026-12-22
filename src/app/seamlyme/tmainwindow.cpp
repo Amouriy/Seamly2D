@@ -213,7 +213,7 @@ void TMainWindow::RetranslateTable()
 	{
 		const int row = ui->tableWidget->currentRow();
 		RefreshTable();
-		ui->tableWidget->selectRow(row);
+		ui->tableWidget->setCurrentCell(row, 0);
 		m_search->refreshList(ui->find_LineEdit->text());
 	}
 }
@@ -228,7 +228,7 @@ void TMainWindow::SetBaseMHeight(int height)
 			const int row = ui->tableWidget->currentRow();
 			currentHeight = UnitConvertor(height, Unit::Cm, mUnit);
 			RefreshData();
-			ui->tableWidget->selectRow(row);
+			ui->tableWidget->setCurrentCell(row, 0);
 		}
 	}
 }
@@ -243,7 +243,7 @@ void TMainWindow::SetBaseMSize(int size)
 			const int row = ui->tableWidget->currentRow();
 			currentSize = UnitConvertor(size, Unit::Cm, mUnit);
 			RefreshData();
-			ui->tableWidget->selectRow(row);
+			ui->tableWidget->setCurrentCell(row, 0);
 		}
 	}
 }
@@ -355,7 +355,7 @@ bool TMainWindow::LoadFile(const QString &path)
 
 			if (ui->tableWidget->rowCount() > 0)
 			{
-				ui->tableWidget->selectRow(0);
+				ui->tableWidget->setCurrentCell(0, 0);
 			}
 
 			MeasurementGUI();
@@ -1385,7 +1385,7 @@ void TMainWindow::Remove()
 
 	if (ui->tableWidget->rowCount() > 0)
 	{
-		ui->tableWidget->selectRow(row);
+		ui->tableWidget->setCurrentCell(row, 0);
 	}
 	else
 	{
@@ -1450,7 +1450,7 @@ void TMainWindow::MoveTop()
 	MeasurementsWasSaved(false);
 	RefreshData();
 	m_search->refreshList(ui->find_LineEdit->text());
-	ui->tableWidget->selectRow(0);
+	ui->tableWidget->setCurrentCell(0, 0);
 }
 
 //---------------------------------------------------------------------------------------------------------------------
@@ -1468,7 +1468,7 @@ void TMainWindow::MoveUp()
 	MeasurementsWasSaved(false);
 	RefreshData();
 	m_search->refreshList(ui->find_LineEdit->text());
-	ui->tableWidget->selectRow(row-1);
+	ui->tableWidget->setCurrentCell(row-1, 0);
 }
 
 //---------------------------------------------------------------------------------------------------------------------
@@ -1486,7 +1486,7 @@ void TMainWindow::MoveDown()
 	MeasurementsWasSaved(false);
 	RefreshData();
 	m_search->refreshList(ui->find_LineEdit->text());
-	ui->tableWidget->selectRow(row+1);
+	ui->tableWidget->setCurrentCell(row+1, 0);
 }
 
 //---------------------------------------------------------------------------------------------------------------------
@@ -1504,7 +1504,7 @@ void TMainWindow::MoveBottom()
 	MeasurementsWasSaved(false);
 	RefreshData();
 	m_search->refreshList(ui->find_LineEdit->text());
-	ui->tableWidget->selectRow(ui->tableWidget->rowCount()-1);
+	ui->tableWidget->setCurrentCell(ui->tableWidget->rowCount()-1, 0);
 }
 
 //---------------------------------------------------------------------------------------------------------------------
@@ -1554,7 +1554,7 @@ void TMainWindow::Fx()
 
 		m_search->refreshList(ui->find_LineEdit->text());
 
-		ui->tableWidget->selectRow(row);
+		ui->tableWidget->setCurrentCell(row, 0);
 	}
 	delete dialog;
 }
@@ -1581,7 +1581,7 @@ void TMainWindow::AddCustom()
 	RefreshData();
 	m_search->refreshList(ui->find_LineEdit->text());
 
-	ui->tableWidget->selectRow(currentRow);
+	ui->tableWidget->setCurrentCell(currentRow, 0);
 
 	ui->actionExportToCSV->setEnabled(true);
 
@@ -1637,7 +1637,7 @@ void TMainWindow::AddKnown()
 		RefreshData();
 		m_search->refreshList(ui->find_LineEdit->text());
 
-		ui->tableWidget->selectRow(currentRow);
+		ui->tableWidget->setCurrentCell(currentRow, 0);
 
 		ui->actionExportToCSV->setEnabled(true);
 
@@ -1727,7 +1727,7 @@ void TMainWindow::ImportFromPattern()
 
 	m_search->refreshList(ui->find_LineEdit->text());
 
-	ui->tableWidget->selectRow(currentRow);
+	ui->tableWidget->setCurrentCell(currentRow, 0);
 
 	MeasurementsWasSaved(false);
 }
@@ -1739,7 +1739,7 @@ void TMainWindow::ChangedSize(int index)
     currentSize = gradationSizes->itemText(index).toInt();
 	RefreshData();
 	m_search->refreshList(ui->find_LineEdit->text());
-	ui->tableWidget->selectRow(row);
+	ui->tableWidget->setCurrentCell(row, 0);
 }
 
 //---------------------------------------------------------------------------------------------------------------------
@@ -1749,7 +1749,7 @@ void TMainWindow::ChangedHeight(int index)
     currentHeight = gradationHeights->itemText(index).toInt();
 	RefreshData();
 	m_search->refreshList(ui->find_LineEdit->text());
-	ui->tableWidget->selectRow(row);
+	ui->tableWidget->setCurrentCell(row, 0);
 }
 
 //---------------------------------------------------------------------------------------------------------------------
@@ -1949,7 +1949,7 @@ void TMainWindow::SaveMName(const QString &text)
 		m_search->refreshList(ui->find_LineEdit->text());
 
 		ui->tableWidget->blockSignals(true);
-		ui->tableWidget->selectRow(row);
+		ui->tableWidget->setCurrentCell(row, 0);
 		ui->tableWidget->blockSignals(false);
 	}
 	else
@@ -2029,7 +2029,7 @@ void TMainWindow::SaveMValue()
 	m_search->refreshList(ui->find_LineEdit->text());
 
 	ui->tableWidget->blockSignals(true);
-	ui->tableWidget->selectRow(row);
+	ui->tableWidget->setCurrentCell(row, 0);
 	ui->tableWidget->blockSignals(false);
 
 	ui->plainTextEditFormula->setTextCursor(cursor);
@@ -2054,7 +2054,7 @@ void TMainWindow::SaveMBaseValue(double value)
 	m_search->refreshList(ui->find_LineEdit->text());
 
 	ui->tableWidget->blockSignals(true);
-	ui->tableWidget->selectRow(row);
+	ui->tableWidget->setCurrentCell(row, 0);
 	ui->tableWidget->blockSignals(false);
 
 	ShowNewMData(false);
@@ -2079,7 +2079,7 @@ void TMainWindow::SaveMSizeIncrease(double value)
 	m_search->refreshList(ui->find_LineEdit->text());
 
 	ui->tableWidget->blockSignals(true);
-	ui->tableWidget->selectRow(row);
+	ui->tableWidget->setCurrentCell(row, 0);
 	ui->tableWidget->blockSignals(false);
 
 	ShowNewMData(false);
@@ -2104,7 +2104,7 @@ void TMainWindow::SaveMHeightIncrease(double value)
 	m_search->refreshList(ui->find_LineEdit->text());
 
 	ui->tableWidget->blockSignals(true);
-	ui->tableWidget->selectRow(row);
+	ui->tableWidget->setCurrentCell(row, 0);
 	ui->tableWidget->blockSignals(false);
 
 	ShowNewMData(false);
@@ -2130,7 +2130,7 @@ void TMainWindow::SaveMDescription()
 	RefreshData();
 
 	ui->tableWidget->blockSignals(true);
-	ui->tableWidget->selectRow(row);
+	ui->tableWidget->setCurrentCell(row, 0);
 	ui->tableWidget->blockSignals(false);
 
 	ui->plainTextEditDescription->setTextCursor(cursor);
@@ -2174,7 +2174,7 @@ void TMainWindow::SaveMFullName()
 		RefreshData();
 
 		ui->tableWidget->blockSignals(true);
-		ui->tableWidget->selectRow(row);
+		ui->tableWidget->setCurrentCell(row, 0);
 		ui->tableWidget->blockSignals(false);
 	}
 	else
@@ -3157,7 +3157,7 @@ void TMainWindow::updatePatternUnit()
 
 	m_search->refreshList(ui->find_LineEdit->text());
 
-	ui->tableWidget->selectRow(row);
+	ui->tableWidget->setCurrentCell(row, 0);
 }
 
 //---------------------------------------------------------------------------------------------------------------------
@@ -3250,7 +3250,7 @@ bool TMainWindow::LoadFromExistingFile(const QString &path)
 
 			if (ui->tableWidget->rowCount() > 0)
 			{
-				ui->tableWidget->selectRow(0);
+				ui->tableWidget->setCurrentCell(0, 0);
 			}
 
 			lock.reset();// Now we can unlock the file

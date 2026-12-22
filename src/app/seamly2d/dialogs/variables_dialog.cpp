@@ -153,7 +153,7 @@ VariablesDialog::VariablesDialog(VContainer *data, VPattern *doc, QWidget *paren
 
     if (ui->variables_tablewidget->rowCount() > 0)
     {
-        ui->variables_tablewidget->selectRow(0);
+        ui->variables_tablewidget->setCurrentCell(0, 0);
     }
 
     // clear text filter string every time a new tab is selected
@@ -616,7 +616,7 @@ void VariablesDialog::refreshPattern()
         m_doc->LiteParseTree(Document::LiteParse);
 
         ui->variables_tablewidget->blockSignals(true);
-        ui->variables_tablewidget->selectRow(row);
+        ui->variables_tablewidget->setCurrentCell(row, 0);
         ui->variables_tablewidget->blockSignals(false);
 
         m_has_changes = false;
@@ -649,7 +649,7 @@ void VariablesDialog::addVariable()
     m_has_changes = true;
     localUpdateTree();
 
-    ui->variables_tablewidget->selectRow(current_row);
+    ui->variables_tablewidget->setCurrentCell(current_row, 0);
 }
 
 //---------------------------------------------------------------------------------------------------------------------
@@ -673,7 +673,7 @@ void VariablesDialog::removeVariable()
 
     if (ui->variables_tablewidget->rowCount() > 0)
     {
-        ui->variables_tablewidget->selectRow(0);
+        ui->variables_tablewidget->setCurrentCell(0, 0);
     }
     else
     {
@@ -697,7 +697,7 @@ void VariablesDialog::moveUp()
     m_has_changes = true;
     localUpdateTree();
 
-    ui->variables_tablewidget->selectRow(row-1);
+    ui->variables_tablewidget->setCurrentCell(row-1, 0);
 }
 
 //---------------------------------------------------------------------------------------------------------------------
@@ -716,7 +716,7 @@ void VariablesDialog::moveDown()
     m_has_changes = true;
     localUpdateTree();
 
-    ui->variables_tablewidget->selectRow(row+1);
+    ui->variables_tablewidget->setCurrentCell(row+1, 0);
 }
 
 //---------------------------------------------------------------------------------------------------------------------
@@ -754,7 +754,7 @@ void VariablesDialog::saveVariableName(const QString &text)
     localUpdateTree();
 
     ui->variables_tablewidget->blockSignals(true);
-    ui->variables_tablewidget->selectRow(row);
+    ui->variables_tablewidget->setCurrentCell(row, 0);
     ui->variables_tablewidget->blockSignals(false);
 }
 
@@ -775,7 +775,7 @@ void VariablesDialog::saveDescription()
 
     const QTextCursor cursor = ui->description_plaintextedit->textCursor();
     ui->variables_tablewidget->blockSignals(true);
-    ui->variables_tablewidget->selectRow(row);
+    ui->variables_tablewidget->setCurrentCell(row, 0);
     ui->variables_tablewidget->blockSignals(false);
     ui->description_plaintextedit->setTextCursor(cursor);
 }
@@ -836,7 +836,7 @@ void VariablesDialog::saveVariableFormula()
 
     const QTextCursor cursor = ui->formula_plaintextedit->textCursor();
     ui->variables_tablewidget->blockSignals(true);
-    ui->variables_tablewidget->selectRow(row);
+    ui->variables_tablewidget->setCurrentCell(row, 0);
     ui->variables_tablewidget->blockSignals(false);
     ui->formula_plaintextedit->setTextCursor(cursor);
 }
@@ -870,7 +870,7 @@ void VariablesDialog::editFormula()
         m_has_changes = true;
         localUpdateTree();
 
-        ui->variables_tablewidget->selectRow(row);
+        ui->variables_tablewidget->setCurrentCell(row, 0);
     }
     delete dialog;
 }

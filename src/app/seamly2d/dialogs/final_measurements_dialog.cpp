@@ -535,7 +535,7 @@ void FinalMeasurementsDialog::selectIndex(int index)
         showMeasurementDetails();
         return;
     }
-    table->selectRow(row);
+    table->setCurrentCell(row, 0);
     table->scrollToItem(table->item(row, ColumnName));
 }
 

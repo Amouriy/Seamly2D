@@ -50,6 +50,7 @@
 #ifndef PATTERNPIECE_TOOL_H
 #define PATTERNPIECE_TOOL_H
 
+#include <QElapsedTimer>
 #include <QtGlobal>
 #include <qcompilerdetection.h>
 #include <QObject>
@@ -186,6 +187,9 @@ protected:
 
 private:
     Q_DISABLE_COPY(PatternPieceTool)
+
+    /** @brief m_ctrl_release_timer time since Ctrl was released, see keyReleaseEvent. */
+    QElapsedTimer           m_ctrl_release_timer;
 
     static quint32          s_copied_piece_id; // piece copied with Duplicate
     static int              s_copy_count;      // pastes since the last Copy, to place each one further along

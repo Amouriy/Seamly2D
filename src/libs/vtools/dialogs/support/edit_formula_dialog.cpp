@@ -695,7 +695,7 @@ void EditFormulaDialog::showVariable(const QMap<key, val> &var)
         }
     }
     ui->tableWidget->blockSignals(false);
-    ui->tableWidget->selectRow(0);
+    ui->tableWidget->setCurrentCell(0, 0);
     ui->tableWidget->resizeColumnsToContents();
     ui->tableWidget->horizontalHeader()->setSectionResizeMode(NameColumn, QHeaderView::Stretch);
     ui->tableWidget->setColumnWidth(ValueColumn, 80);
@@ -749,7 +749,7 @@ void EditFormulaDialog::showCustomVariable(const QMap<key, val> &var)
     }
 
     ui->tableWidget->blockSignals(false);
-    ui->tableWidget->selectRow(0);
+    ui->tableWidget->setCurrentCell(0, 0);
     ui->tableWidget->setColumnWidth(NameColumn, 80);
     ui->tableWidget->resizeColumnsToContents();
     ui->tableWidget->horizontalHeader()->setSectionResizeMode(NameColumn, QHeaderView::Stretch);
@@ -836,7 +836,7 @@ void EditFormulaDialog::showMeasurements(const QMap<QString, QSharedPointer<Meas
     }
 
     ui->tableWidget->blockSignals(false);
-    ui->tableWidget->selectRow(0);
+    ui->tableWidget->setCurrentCell(0, 0);
     ui->tableWidget->resizeColumnsToContents();
     ui->tableWidget->setColumnWidth(NameColumn, 80);
     ui->tableWidget->horizontalHeader()->setSectionResizeMode(NameColumn, QHeaderView::Stretch);
@@ -870,7 +870,7 @@ void EditFormulaDialog::showFunctions()
     }
 
     ui->tableWidget->blockSignals(false);
-    ui->tableWidget->selectRow(0);
+    ui->tableWidget->setCurrentCell(0, 0);
     ui->tableWidget->resizeColumnsToContents();
     ui->tableWidget->horizontalHeader()->setStretchLastSection(false);
 }
