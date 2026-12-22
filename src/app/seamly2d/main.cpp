@@ -102,6 +102,7 @@ int main(int argc, char *argv[])
     // Initialize resources for the application
     Q_INIT_RESOURCE(cursor);
     Q_INIT_RESOURCE(icon);
+    Q_INIT_RESOURCE(modern);
     Q_INIT_RESOURCE(schema);
     Q_INIT_RESOURCE(theme);
     Q_INIT_RESOURCE(flags);

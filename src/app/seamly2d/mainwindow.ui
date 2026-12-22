@@ -791,7 +791,7 @@
   <widget class="QDockWidget" name="toolbox_DockWidget">
    <property name="minimumSize">
     <size>
-     <width>158</width>
+     <width>172</width>
      <height>530</height>
     </size>
    </property>

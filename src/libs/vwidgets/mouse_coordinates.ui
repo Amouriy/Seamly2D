@@ -6,19 +6,19 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>282</width>
+    <width>318</width>
     <height>24</height>
    </rect>
   </property>
   <property name="minimumSize">
    <size>
-    <width>270</width>
+    <width>306</width>
     <height>24</height>
    </size>
   </property>
   <property name="maximumSize">
    <size>
-    <width>282</width>
+    <width>318</width>
     <height>24</height>
    </size>
   </property>
@@ -44,13 +44,13 @@
       <widget class="QLabel" name="xpos_Label">
        <property name="minimumSize">
         <size>
-         <width>30</width>
+         <width>42</width>
          <height>20</height>
         </size>
        </property>
        <property name="maximumSize">
         <size>
-         <width>30</width>
+         <width>42</width>
          <height>20</height>
         </size>
        </property>
@@ -101,13 +101,13 @@
       <widget class="QLabel" name="ypos_Label">
        <property name="minimumSize">
         <size>
-         <width>30</width>
+         <width>42</width>
          <height>20</height>
         </size>
        </property>
        <property name="maximumSize">
         <size>
-         <width>30</width>
+         <width>42</width>
          <height>20</height>
         </size>
        </property>
@@ -158,13 +158,13 @@
       <widget class="QLabel" name="units_Label">
        <property name="minimumSize">
         <size>
-         <width>30</width>
+         <width>42</width>
          <height>20</height>
         </size>
        </property>
        <property name="maximumSize">
         <size>
-         <width>30</width>
+         <width>42</width>
          <height>20</height>
         </size>
        </property>

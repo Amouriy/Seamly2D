@@ -2568,14 +2568,22 @@ QComboBox *MainWindow::SetGradationList(QLabel *label, const QStringList &list)
 }
 
 //---------------------------------------------------------------------------------------------------------------------
+/// @brief stageArrow loads an arrow of the mode toolbar and mirrors it if the GUI runs right-to-left.
+static QPixmap stageArrow(const QString &file_name)
+{
+    const QPixmap arrow(file_name);
+    return QApplication::isRightToLeft() ? arrow.transformed(QTransform().scale(-1, 1)) : arrow;
+}
+
+//---------------------------------------------------------------------------------------------------------------------
 void MainWindow::initializeModesToolBar()
 {
     leftGoToStage = new QLabel(this);
-    leftGoToStage->setPixmap(QPixmap("://icon/24x24/fast_forward_left_to_right_arrow.png"));
+    leftGoToStage->setPixmap(stageArrow(QStringLiteral("://icon/24x24/fast_forward_left_to_right_arrow.png")));
     ui->mode_ToolBar->insertWidget(ui->pieceMode_Action, leftGoToStage);
 
     rightGoToStage = new QLabel(this);
-    rightGoToStage->setPixmap(QPixmap("://icon/24x24/left_to_right_arrow.png"));
+    rightGoToStage->setPixmap(stageArrow(QStringLiteral("://icon/24x24/left_to_right_arrow.png")));
     ui->mode_ToolBar->insertWidget(ui->layoutMode_Action, rightGoToStage);
 }
 
@@ -4110,8 +4118,8 @@ void MainWindow::showDraftMode(bool checked)
         qCDebug(vMainWindow, "Show draft scene");
         handleArrowTool(true);
 
-        leftGoToStage->setPixmap(QPixmap("://icon/24x24/fast_forward_left_to_right_arrow.png"));
-        rightGoToStage->setPixmap(QPixmap("://icon/24x24/left_to_right_arrow.png"));
+        leftGoToStage->setPixmap(stageArrow(QStringLiteral("://icon/24x24/fast_forward_left_to_right_arrow.png")));
+        rightGoToStage->setPixmap(stageArrow(QStringLiteral("://icon/24x24/left_to_right_arrow.png")));
 
         ui->showDraftMode->setChecked(true);
         ui->pieceMode_Action->setChecked(false);
@@ -4180,8 +4188,8 @@ void MainWindow::showPieceMode(bool checked)
         }
         draft_block_combobox->setCurrentIndex(draft_block_combobox->count()-1); // Need to get data about all blocks.
 
-        leftGoToStage->setPixmap(QPixmap("://icon/24x24/right_to_left_arrow.png"));
-        rightGoToStage->setPixmap(QPixmap("://icon/24x24/left_to_right_arrow.png"));
+        leftGoToStage->setPixmap(stageArrow(QStringLiteral("://icon/24x24/right_to_left_arrow.png")));
+        rightGoToStage->setPixmap(stageArrow(QStringLiteral("://icon/24x24/left_to_right_arrow.png")));
 
         ui->showDraftMode->setChecked(false);
         ui->pieceMode_Action->setChecked(true);
@@ -4263,8 +4271,8 @@ void MainWindow::showLayoutMode(bool checked)
         }
         draft_block_combobox->setCurrentIndex(draft_block_combobox->count()-1);// Need to get data about all draft blocks
 
-        leftGoToStage->setPixmap(QPixmap("://icon/24x24/right_to_left_arrow.png"));
-        rightGoToStage->setPixmap(QPixmap("://icon/24x24/fast_forward_right_to_left_arrow.png"));
+        leftGoToStage->setPixmap(stageArrow(QStringLiteral("://icon/24x24/right_to_left_arrow.png")));
+        rightGoToStage->setPixmap(stageArrow(QStringLiteral("://icon/24x24/fast_forward_right_to_left_arrow.png")));
 
         ui->showDraftMode->setChecked(false);
         ui->pieceMode_Action->setChecked(false);
@@ -5639,6 +5647,15 @@ void MainWindow::ReadSettings()
     restoreState(settings->GetWindowState());
     restoreState(settings->GetToolbarsState(), APP_VERSION);
 
+    if (settings->GetToolbarsState().isEmpty())
+    {
+        // First start: by default the docks take most of the window, leave the space to the drawing.
+        QTimer::singleShot(0, this, [this]()
+        {
+            resizeDocks({ui->groups_DockWidget, ui->pieces_DockWidget}, {300, 300}, Qt::Horizontal);
+        });
+    }
+
     // Scene antialiasing
     const bool graphOutputValue = settings->GetGraphicalOutput();
     ui->view->setRenderHint(QPainter::Antialiasing, graphOutputValue);
@@ -6083,8 +6100,8 @@ QT_WARNING_POP
 //---------------------------------------------------------------------------------------------------------------------
 void MainWindow::initializeDocksContain()
 {
-    setTabPosition(Qt::RightDockWidgetArea, QTabWidget::West);
-    setTabPosition(Qt::LeftDockWidgetArea, QTabWidget::East);
+    setTabPosition(Qt::RightDockWidgetArea, QTabWidget::North);
+    setTabPosition(Qt::LeftDockWidgetArea, QTabWidget::North);
 
     initPropertyEditor();
 

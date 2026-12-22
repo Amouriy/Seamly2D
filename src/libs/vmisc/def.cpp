@@ -394,6 +394,50 @@ QStringList SupportedLocales()
     return locales;
 }
 
+/// @brief modernPalette colors of the modern light theme. Matches share/resources/modern/modern.qss.
+QPalette modernPalette()
+{
+    const QColor text(31, 42, 58);
+    const QColor accent(37, 99, 201);
+    const QColor disabled_text(151, 162, 179);
+
+    QPalette palette;
+    palette.setColor(QPalette::Window,          QColor(243, 245, 249));
+    palette.setColor(QPalette::WindowText,      text);
+    palette.setColor(QPalette::Base,            Qt::white);
+    palette.setColor(QPalette::AlternateBase,   QColor(247, 249, 252));
+    palette.setColor(QPalette::ToolTipBase,     QColor(38, 50, 74));
+    palette.setColor(QPalette::ToolTipText,     Qt::white);
+    palette.setColor(QPalette::Text,            text);
+    palette.setColor(QPalette::PlaceholderText, QColor(120, 132, 150));
+    palette.setColor(QPalette::Button,          QColor(250, 251, 253));
+    palette.setColor(QPalette::ButtonText,      text);
+    palette.setColor(QPalette::BrightText,      Qt::red);
+    palette.setColor(QPalette::Link,            accent);
+    palette.setColor(QPalette::Highlight,       accent);
+    palette.setColor(QPalette::HighlightedText, Qt::white);
+
+    palette.setColor(QPalette::Disabled, QPalette::Text,            disabled_text);
+    palette.setColor(QPalette::Disabled, QPalette::WindowText,      disabled_text);
+    palette.setColor(QPalette::Disabled, QPalette::ButtonText,      disabled_text);
+    palette.setColor(QPalette::Disabled, QPalette::Base,            QColor(238, 241, 246));
+    palette.setColor(QPalette::Disabled, QPalette::Highlight,       QColor(210, 217, 228));
+    palette.setColor(QPalette::Disabled, QPalette::HighlightedText, disabled_text);
+
+    return palette;
+}
+
+/// @brief modernStyleSheet returns the application style sheet of the modern light theme.
+QString modernStyleSheet()
+{
+    QFile file(QStringLiteral(":/modern/modern.qss"));
+    if (!file.open(QIODevice::ReadOnly | QIODevice::Text))
+    {
+        return QString();
+    }
+    return QString::fromUtf8(file.readAll());
+}
+
 QPalette lightPalette()
 {
     QPalette palette;

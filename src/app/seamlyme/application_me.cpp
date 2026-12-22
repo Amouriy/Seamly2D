@@ -358,7 +358,8 @@ void ApplicationME::setTheme()
     // Native window backgrounds must use the same appearance as the custom palette.
     Qt::ColorScheme color_scheme = Qt::ColorScheme::Unknown;
     const auto selected_theme = static_cast<AppTheme>(theme);
-    if (selected_theme == AppTheme::LightFusion || selected_theme == AppTheme::classic)
+    if (selected_theme == AppTheme::LightFusion || selected_theme == AppTheme::classic
+        || selected_theme == AppTheme::ModernLight)
     {
         color_scheme = Qt::ColorScheme::Light;
     }
@@ -378,7 +379,7 @@ void ApplicationME::setTheme()
 
         if (scheme == Qt::ColorScheme::Light)
         {
-            theme = 0;
+            theme = static_cast<int>(AppTheme::ModernLight);
         }
         else if (scheme == Qt::ColorScheme::Dark)
         {
@@ -386,6 +387,7 @@ void ApplicationME::setTheme()
         }
     }
 
+    QString style_sheet;
     switch (theme)
     {
         case 0:
@@ -418,8 +420,17 @@ void ApplicationME::setTheme()
             palette = darkPalette();
             break;
         }
+        case 6:
+        default:
+        {
+            setStyle("Fusion");
+            palette = modernPalette();
+            style_sheet = modernStyleSheet();
+            break;
+        }
     }
     setPalette(palette);
+    setStyleSheet(style_sheet);
 }
 
 //---------------------------------------------------------------------------------------------------------------------

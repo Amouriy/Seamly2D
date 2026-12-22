@@ -74,6 +74,7 @@ SeamlyMePreferencesConfigurationPage::SeamlyMePreferencesConfigurationPage(QWidg
 
     //-------------------- Startup
     // Theme
+    ui->theme_ComboBox->addItem("Modern Light", 6);
     ui->theme_ComboBox->addItem("Fusion Light", 0);
     ui->theme_ComboBox->addItem("Fusion Dark", 1);
     ui->theme_ComboBox->addItem("Fusion Twilight", 2);

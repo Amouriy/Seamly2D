@@ -11931,7 +11931,7 @@ Do you want to save your changes?</source>
     </message>
     <message>
         <source>Measurement diagram</source>
-        <translation>رسم توضيحي للقياس</translation>
+        <translation>مخطط القياس</translation>
     </message>
     <message>
         <source>About Qt</source>

@@ -2,37 +2,59 @@
     <qresource prefix="/">
         <file>icon/64x64/icon64x64.png</file>
         <file>icon/32x32/draw.png</file>
+        <file>icon/32x32/draw@2x.png</file>
         <file>icon/32x32/kontur.png</file>
+        <file>icon/32x32/kontur@2x.png</file>
         <file>icon/32x32/arrow_cursor.png</file>
         <file>icon/32x32/arrow_cursor@2x.png</file>
         <file>icon/32x32/new_draw.png</file>
+        <file>icon/32x32/new_draw@2x.png</file>
         <file>icon/32x32/option_draw.png</file>
+        <file>icon/32x32/option_draw@2x.png</file>
         <file>icon/32x32/table.png</file>
+        <file>icon/32x32/table@2x.png</file>
         <file>icon/24x24/putHere.png</file>
         <file>icon/24x24/equal.png</file>
         <file>icon/32x32/history.png</file>
+        <file>icon/32x32/history@2x.png</file>
         <file>icon/32x32/put_after.png</file>
         <file>icon/32x32/layout.png</file>
+        <file>icon/32x32/layout@2x.png</file>
         <file>icon/16x16/mirror.png</file>
+        <file>icon/16x16/mirror@2x.png</file>
         <file>icon/config.png</file>
         <file>icon/pattern_config.png</file>
         <file>icon/32x32/arrowLeft.png</file>
+        <file>icon/32x32/arrowLeft@2x.png</file>
         <file>icon/32x32/arrowRight.png</file>
+        <file>icon/32x32/arrowRight@2x.png</file>
         <file>icon/32x32/arrowRightDown.png</file>
+        <file>icon/32x32/arrowRightDown@2x.png</file>
         <file>icon/32x32/arrowDown.png</file>
+        <file>icon/32x32/arrowDown@2x.png</file>
         <file>icon/32x32/arrowRightUp.png</file>
+        <file>icon/32x32/arrowRightUp@2x.png</file>
         <file>icon/32x32/arrowLeftDown.png</file>
+        <file>icon/32x32/arrowLeftDown@2x.png</file>
         <file>icon/32x32/arrowUp.png</file>
+        <file>icon/32x32/arrowUp@2x.png</file>
         <file>icon/32x32/arrowLeftUp.png</file>
+        <file>icon/32x32/arrowLeftUp@2x.png</file>
         <file>icon/32x32/putHereLeft.png</file>
         <file>icon/16x16/info.png</file>
+        <file>icon/16x16/info@2x.png</file>
         <file>icon/16x16/measurement.png</file>
+        <file>icon/16x16/measurement@2x.png</file>
         <file>icon/16x16/landscape.png</file>
         <file>icon/16x16/portrait.png</file>
         <file>icon/16x16/template.png</file>
+        <file>icon/16x16/template@2x.png</file>
         <file>icon/32x32/pdf.png</file>
+        <file>icon/32x32/pdf@2x.png</file>
         <file>icon/24x24/fx.png</file>
+        <file>icon/24x24/fx@2x.png</file>
         <file>icon/16x16/fx.png</file>
+        <file>icon/16x16/fx@2x.png</file>
         <file>icon/16x16/roll.png</file>
         <file>icon/16x16/progress.gif</file>
         <file>icon/16x16/toolsectionline.png</file>
@@ -40,13 +62,20 @@
         <file>icon/16x16/toolsectionarc.png</file>
         <file>icon/16x16/toolsectionpoint.png</file>
         <file>icon/16x16/toolsectiondetail.png</file>
+        <file>icon/16x16/toolsectiondetail@2x.png</file>
         <file>icon/16x16/toolsectionlayout.png</file>
+        <file>icon/16x16/toolsectionlayout@2x.png</file>
         <file>icon/24x24/fast_forward_left_to_right_arrow.png</file>
+        <file>icon/24x24/fast_forward_left_to_right_arrow@2x.png</file>
         <file>icon/24x24/fast_forward_right_to_left_arrow.png</file>
+        <file>icon/24x24/fast_forward_right_to_left_arrow@2x.png</file>
         <file>icon/24x24/left_to_right_arrow.png</file>
+        <file>icon/24x24/left_to_right_arrow@2x.png</file>
         <file>icon/24x24/right_to_left_arrow.png</file>
+        <file>icon/24x24/right_to_left_arrow@2x.png</file>
         <file>icon/32x32/clockwise.png</file>
         <file>icon/32x32/syncM.png</file>
+        <file>icon/32x32/syncM@2x.png</file>
         <file>icon/16x16/toolsectionarc@2x.png</file>
         <file>icon/16x16/toolsectioncurve@2x.png</file>
         <file>icon/16x16/toolsectionline@2x.png</file>
@@ -81,11 +110,17 @@
         <file>icon/graphics_view_config.png</file>
         <file>icon/32x32/anchor_point.png</file>
         <file>icon/16x16/toolsectionpatternpiece.png</file>
+        <file>icon/16x16/toolsectionpatternpiece@2x.png</file>
         <file>icon/32x32/edit.png</file>
+        <file>icon/32x32/edit@2x.png</file>
         <file>icon/32x32/filter.png</file>
+        <file>icon/32x32/filter@2x.png</file>
         <file>icon/32x32/clear.png</file>
+        <file>icon/32x32/clear@2x.png</file>
         <file>icon/32x32/decrease_size.png</file>
+        <file>icon/32x32/decrease_size@2x.png</file>
         <file>icon/32x32/increase_size.png</file>
+        <file>icon/32x32/increase_size@2x.png</file>
         <file>icon/32x32/pen_color.png</file>
         <file>icon/32x32/pen_color@2x.png</file>
         <file>icon/16x16/origin.png</file>
@@ -99,17 +134,26 @@
         <file>icon/32x32/wireframe.png</file>
         <file>icon/32x32/wireframe@2x.png</file>
         <file>icon/32x32/find.png</file>
+        <file>icon/32x32/find@2x.png</file>
         <file>icon/32x32/calculator.png</file>
+        <file>icon/32x32/calculator@2x.png</file>
         <file>icon/32x32/alignment.png</file>
         <file>icon/32x32/lock_hover.png</file>
+        <file>icon/32x32/lock_hover@2x.png</file>
         <file>icon/32x32/lock_off.png</file>
+        <file>icon/32x32/lock_off@2x.png</file>
         <file>icon/32x32/lock_on.png</file>
+        <file>icon/32x32/lock_on@2x.png</file>
         <file>icon/32x32/visible_hover.png</file>
+        <file>icon/32x32/visible_hover@2x.png</file>
         <file>icon/32x32/visible_off.png</file>
+        <file>icon/32x32/visible_off@2x.png</file>
         <file>icon/32x32/visible_on.png</file>
+        <file>icon/32x32/visible_on@2x.png</file>
         <file>icon/32x32/horizontal_arrow.png</file>
         <file>icon/32x32/vertical_arrow.png</file>
         <file>icon/32x32/trashcan.png</file>
+        <file>icon/32x32/trashcan@2x.png</file>
         <file>icon/32x32/units_cm_hover.png</file>
         <file>icon/32x32/units_cm_on.png</file>
         <file>icon/32x32/units_in_hover.png</file>
@@ -124,17 +168,21 @@
         <file>icon/2d_shortcuts.png</file>
         <file>icon/logos/seamly_logo_32.png</file>
         <file>icon/32x32/clipboard_icon.png</file>
+        <file>icon/32x32/clipboard_icon@2x.png</file>
         <file>icon/32x32/printer_icon.png</file>
+        <file>icon/32x32/printer_icon@2x.png</file>
         <file>icon/me_shortcuts.png</file>
         <file>icon/logos/seamlyme_logo_32.png</file>
         <file>icon/logos/seamlyme_logo_96.png</file>
         <file>icon/logos/seamly_logo_192.png</file>
         <file>icon/logos/seamly_logo_96.png</file>
         <file>icon/32x32/pdf_icon.png</file>
+        <file>icon/32x32/pdf_icon@2x.png</file>
         <file>icon/32x32/2d_key_icon.png</file>
         <file>icon/32x32/me_key_icon.png</file>
         <file>icon/show_info_icon.png</file>
         <file>icon/16x16/show_info16_icon.png</file>
+        <file>icon/16x16/show_info16_icon@2x.png</file>
         <file>icon/BuiltWithQt.png</file>
         <file>icon/24x24/reverse.png</file>
         <file>icon/160x64/anchor_point.png</file>
@@ -146,17 +194,26 @@
         <file>icon/160x64/properties.png</file>
         <file>icon/160x64/seam_allowance.png</file>
         <file>icon/32x32/color_picker.png</file>
+        <file>icon/32x32/color_picker@2x.png</file>
         <file>icon/32x32/checkmark.png</file>
         <file>icon/32x32/checkmark@2x.png</file>
         <file>icon/64x64/rotation.png</file>
         <file>icon/32x32/add.png</file>
+        <file>icon/32x32/add@2x.png</file>
         <file>icon/32x32/remove.png</file>
+        <file>icon/32x32/remove@2x.png</file>
         <file>icon/32x32/individual_size_file.png</file>
+        <file>icon/32x32/individual_size_file@2x.png</file>
         <file>icon/32x32/multisize_size_file.png</file>
+        <file>icon/32x32/multisize_size_file@2x.png</file>
         <file>icon/32x32/seamly2d_file.png</file>
+        <file>icon/32x32/seamly2d_file@2x.png</file>
         <file>icon/32x32/template_size_file.png</file>
+        <file>icon/32x32/template_size_file@2x.png</file>
         <file>icon/24x24/insert_fx.png</file>
+        <file>icon/24x24/insert_fx@2x.png</file>
         <file>icon/32x32/insert_fx.png</file>
+        <file>icon/32x32/insert_fx@2x.png</file>
         <file>icon/32x32/body_scan.png</file>
         <file>icon/32x32/body_scan@2x.png</file>
         <file>icon/body_scan.png</file>
@@ -166,6 +223,7 @@
         <file>icon/32x32/units_mm_hover.png</file>
         <file>icon/32x32/units_mm_on.png</file>
         <file>icon/32x32/backup_files.png</file>
+        <file>icon/32x32/backup_files@2x.png</file>
         <file>icon/svg/word.svg</file>
         <file>icon/svg/case.svg</file>
         <file>icon/svg/regex.svg</file>

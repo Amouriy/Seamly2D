@@ -73,6 +73,7 @@ int main(int argc, char *argv[])
     Q_INIT_RESOURCE(seamlymeicon);
     Q_INIT_RESOURCE(theme);
     Q_INIT_RESOURCE(icon);
+    Q_INIT_RESOURCE(modern);
     Q_INIT_RESOURCE(schema);
     Q_INIT_RESOURCE(flags);
     Q_INIT_RESOURCE(diagrams);

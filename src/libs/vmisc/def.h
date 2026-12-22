@@ -80,7 +80,8 @@ enum class AppTheme
     TwilightFusion,
     System,
     classic,
-    Windows11
+    Windows11,
+    ModernLight
 };
 
 enum class Position : char
@@ -613,6 +614,8 @@ qreal normalize(const qreal value, const qreal start, const qreal end);
 void InitLanguages(QComboBox *combobox);
 Q_REQUIRED_RESULT QStringList SupportedLocales();
 
+QPalette  modernPalette();
+QString   modernStyleSheet();
 QPalette  lightPalette();
 QPalette  darkPalette();
 QPalette  twilightPalette();

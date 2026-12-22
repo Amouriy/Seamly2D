@@ -97,7 +97,7 @@ const QString settingConfigurationFax                    = QStringLiteral("graph
 const QString settingConfigurationEmail                  = QStringLiteral("graphicsview/email");
 const QString settingConfigurationWebsite                = QStringLiteral("graphicsview/website");
 
-const QString settingConfigurationAppTheme               = QStringLiteral("configuration/appTheme");
+const QString settingConfigurationAppTheme               = QStringLiteral("configuration/theme");
 const QString settingConfigurationShowWelcome            = QStringLiteral("configuration/showWelcome");
 const QString settingConfigurationOsSeparator            = QStringLiteral("configuration/osSeparator");
 
@@ -657,7 +657,7 @@ void VCommonSettings::setDefaultPieceTemplate(const QString &value)
 //---------------------------------------------------------------------------------------------------------------------
 int VCommonSettings::getAppTheme() const
 {
-    return value(settingConfigurationAppTheme, 0).toInt();
+    return value(settingConfigurationAppTheme, static_cast<int>(AppTheme::ModernLight)).toInt();
 }
 
 //---------------------------------------------------------------------------------------------------------------------

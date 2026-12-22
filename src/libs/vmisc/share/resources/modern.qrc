@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/modern">
+        <file alias="check.png">modern/check.png</file>
+        <file alias="check@2x.png">modern/check@2x.png</file>
+        <file alias="chevron-down.png">modern/chevron-down.png</file>
+        <file alias="chevron-down@2x.png">modern/chevron-down@2x.png</file>
+        <file alias="chevron-up.png">modern/chevron-up.png</file>
+        <file alias="chevron-up@2x.png">modern/chevron-up@2x.png</file>
+        <file alias="close.png">modern/close.png</file>
+        <file alias="close@2x.png">modern/close@2x.png</file>
+        <file alias="float.png">modern/float.png</file>
+        <file alias="float@2x.png">modern/float@2x.png</file>
+        <file alias="more.png">modern/more.png</file>
+        <file alias="more@2x.png">modern/more@2x.png</file>
+        <file alias="modern.qss">modern/modern.qss</file>
+    </qresource>
+</RCC>
