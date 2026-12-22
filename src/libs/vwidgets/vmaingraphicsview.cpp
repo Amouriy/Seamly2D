@@ -485,6 +485,10 @@ VMainGraphicsView::VMainGraphicsView(QWidget *parent)
     , m_startPos(QPoint())
     , cursorPos(QPoint())
 {
+    // Patterns are drawn the same way in every language. In a right-to-left view Qt shifts the content without
+    // repainting it when the scene grows, which leaves old lines on the screen.
+    setLayoutDirection(Qt::LeftToRight);
+
     initScrollBars();
 
     this->setResizeAnchor(QGraphicsView::AnchorUnderMouse);
