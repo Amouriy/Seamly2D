@@ -389,7 +389,8 @@ QStringList SupportedLocales()
                                               << QStringLiteral("en_GB")
                                               << QStringLiteral("tr_TR")
                                               << QStringLiteral("pl_PL")
-                                              << QStringLiteral("hu_HU");
+                                              << QStringLiteral("hu_HU")
+                                              << QStringLiteral("ar_001");
     return locales;
 }
 

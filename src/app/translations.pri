@@ -29,7 +29,8 @@ isEmpty(LOCALES){
         el_GR \
         tr_TR \
         pl_PL \
-        hu_HU
+        hu_HU \
+        ar_001
 } else {
     LANGUAGES = $${LOCALES}
 }

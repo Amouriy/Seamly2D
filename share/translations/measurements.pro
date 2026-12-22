@@ -37,7 +37,8 @@ LANGUAGES += \
     el_GR \
     tr_TR \
     pl_PL \ 
-    hu_HU
+    hu_HU \
+    ar_001
 
 for(lang, LANGUAGES) {
     TRANSLATIONS += measurements_$${lang}.ts

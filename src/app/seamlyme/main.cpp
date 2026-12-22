@@ -98,9 +98,9 @@ int main(int argc, char *argv[])
             SeamlyMeWelcomeDialog *dialog = new SeamlyMeWelcomeDialog();
             dialog->setAttribute(Qt::WA_DeleteOnClose, true);
             dialog->exec();
-            // Load translations based on the locale setting
-            app.loadTranslations(settings->getLocale());
         }
+        // Always load translations based on the locale setting, even if the welcome dialog is hidden
+        app.loadTranslations(settings->getLocale());
     }
 
     QTimer::singleShot(0, &app, &ApplicationME::processCommandLine);
